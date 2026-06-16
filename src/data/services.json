@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "cloud-migration",
+    "title": "Enterprise Cloud Migration",
+    "icon": "cloud",
+    "description": "Seamless transition of your legacy infrastructure to high-performance, cost-effective AWS or Azure environments.",
+    "longDescription": "We help B2B organizations modernize their infrastructure by migrating legacy workloads to the cloud. Our team designs highly resilient, automated, and serverless architectures tailored to your operational needs.",
+    "benefits": [
+      "Up to 40% reduction in infrastructure operating costs",
+      "Auto-scaling capacity to meet fluctuating B2B transaction volume",
+      "Continuous monitoring and automated backups setup"
+    ],
+    "techStack": ["AWS", "Azure", "Terraform", "Docker", "Kubernetes"]
+  },
+  {
+    "slug": "cybersecurity",
+    "title": "Zero-Trust Cybersecurity",
+    "icon": "shield",
+    "description": "Comprehensive security audits, continuous vulnerability assessments, and strict compliance alignment.",
+    "longDescription": "Our security services protect your data layers and operations against external threats. We design and implement robust, zero-trust security postures that align with local and international regulations, including India's Digital Personal Data Protection (DPDP) Act.",
+    "benefits": [
+      "Rigorous DPDP Act and GDPR compliance assurance",
+      "24/7 endpoint telemetry monitoring and active anomaly detection",
+      "Employee access control protocols & data protection policies"
+    ],
+    "techStack": ["FastAPI", "OAuth2", "HashiCorp Vault", "WAF", "IAM"]
+  },
+  {
+    "slug": "systems-integration",
+    "title": "Custom Systems Integration",
+    "icon": "integration",
+    "description": "Custom B2B API gateways, high-speed message broker setups, and ERP/CRM system connections.",
+    "longDescription": "We eliminate operational silos by bridging your business software. Our systems integrations design custom middleware, connect external databases, and deploy secure B2B API gateways to automate data flow between tools.",
+    "benefits": [
+      "Automated real-time inventory and supply chain synchronizations",
+      "Secure payment and billing gateways integration (e.g. Stripe, Razorpay)",
+      "Centralized performance dashboards for executive monitoring"
+    ],
+    "techStack": ["Next.js", "FastAPI", "RabbitMQ", "Prisma", "PostgreSQL"]
+  },
+  {
+    "slug": "it-consulting",
+    "title": "Strategic IT Consulting",
+    "icon": "consulting",
+    "description": "Fractional CTO support, technical debt reviews, and enterprise digital transformation blueprints.",
+    "longDescription": "Navigate technical choices with confidence. We partner with B2B leaders to audit codebases, identify development bottlenecks, draft technology roadmaps, and optimize resources for scalable future growth.",
+    "benefits": [
+      "Clear, actionable digital roadmap and tech debt audits",
+      "Expert alignment of business growth targets with IT capacity",
+      "Cost-benefit reviews of emerging tech (e.g. AI systems)"
+    ],
+    "techStack": ["ITIL", "CoBIT", "Agile Roadmap Tools", "Tech Audits"]
+  }
+]

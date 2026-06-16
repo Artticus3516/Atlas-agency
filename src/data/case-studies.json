@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fintech-migration",
+    "client": "Apex FinTech Services",
+    "title": "Migrating a Legacy Banking Gateway to AWS Serverless",
+    "category": "Cloud Architecture",
+    "summary": "Apex FinTech needed to support a 500% transaction surge during month-end settlements without incurring continuous idle server costs.",
+    "challenge": "Their on-premise system struggled with resource allocation and lacked high-availability configurations, leading to transaction drop-offs and compliance concerns.",
+    "solution": "We re-architected their settlement processing into an AWS Lambda and SQS serverless event-driven architecture, validating all data payloads securely.",
+    "metrics": {
+      "costSavings": "35% reduction in compute overhead",
+      "performance": "99.99% successful settlements rate",
+      "uptime": "Zero downtime during peak billing periods"
+    }
+  },
+  {
+    "id": "retail-security",
+    "client": "Velo Retail Logistics",
+    "title": "Implementing Zero-Trust Architecture for Supply Chain Terminals",
+    "category": "Cybersecurity",
+    "summary": "Velo Retail sought to secure client tracking points across 15 distribution centers while satisfying new regional data protection guidelines.",
+    "challenge": "Their field offices used mixed legacy routers and had no centralized, compliant data logging, exposing data in transit.",
+    "solution": "We set up an encrypted private tunnel network, added multifactor authentication gates for warehouse terminals, and anonymized incoming logs to adhere to compliance acts.",
+    "metrics": {
+      "costSavings": "Prevented data leak risks across all endpoints",
+      "performance": "100% compliance score in third-party audits",
+      "uptime": "Zero operational disruptions during deployment"
+    }
+  },
+  {
+    "id": "saas-integration",
+    "client": "Intellect B2B SaaS",
+    "title": "Re-architecting API Pipelines for Global SaaS Integrations",
+    "category": "Systems Integration",
+    "summary": "Intellect B2B needed to synchronize customer usage metrics with automated billing systems to process billing cycles faster.",
+    "challenge": "High latencies in database updates created billing sync errors, resulting in hours of manual database reconciliation weekly.",
+    "solution": "We deployed a fast Redis cache layer and automated queue sync handlers using RabbitMQ to process data updates asynchronously.",
+    "metrics": {
+      "costSavings": "Reduced billing sync latency from 15 mins to under 2 secs",
+      "performance": "Eliminated manual billing corrections entirely",
+      "uptime": "Seamless handling of up to 10M events daily"
+    }
+  }
+]

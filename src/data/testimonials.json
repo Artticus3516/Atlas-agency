@@ -1,0 +1,20 @@
+[
+  {
+    "quote": "Atlas Solutions transformed our cloud operations. Their migrations team kept our systems running continuously with zero client disruption, and our monthly server bill was cut by more than a third.",
+    "author": "Rohan Deshmukh",
+    "role": "VP of Infrastructure",
+    "company": "Apex FinTech Services"
+  },
+  {
+    "quote": "Compliance was a major challenge for our logistics network under the new DPDP regulations. Atlas Solutions designed a zero-trust architecture that passed audits seamlessly on the first attempt.",
+    "author": "Anjali Sen",
+    "role": "Chief Information Officer",
+    "company": "Velo Retail Logistics"
+  },
+  {
+    "quote": "Their custom integration middleware cleared our back-office database logjams. Transactions are updated in real-time, giving our finance team complete accuracy for the first time.",
+    "author": "Sarah Jenkins",
+    "role": "Technical Director",
+    "company": "Intellect B2B SaaS"
+  }
+]
